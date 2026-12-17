@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ehab Halabi Abo Kher — Artista visivo</title>
+<meta name="claude:search" content="Sito personale bilingue (italiano e inglese) di un artista visivo e multimediale, in stile svizzero rosso, nero e bianco. La home mostra tre anteprime per sezione; ogni sezione (video, installazioni e video mapping, performance, findings, fotografia, bio e CV, contatti) ha la sua pagina con tutti i lavori. Portfolio d'artista con selettore di lingua e contenuti gestiti da un pannello.">
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;112,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<nav><div class="wrap">
+  <a class="logo" href="index.html">EHAB HALABI <b>■</b></a>
+  <div class="links"><a href="video.html" data-t="n_video"></a><a href="installazioni.html" data-t="n_inst"></a><a href="performance.html" data-t="n_perf"></a><a href="findings.html" data-t="n_find"></a><a href="fotografia.html" data-t="n_foto"></a><a href="bio.html" data-t="n_bio"></a><a href="bio.html#cv" data-t="n_cv"></a><a href="contatti.html" data-t="n_cont"></a></div>
+  <div class="lang" role="group" aria-label="Lingua / Language">
+    <button id="l-it" aria-pressed="true" lang="it">IT</button><button id="l-en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Ehab<br>Halabi<br>Abo Kher<span>.</span></h1>
+    <p data-t="h_sub"></p>
+    <a class="btn" href="#video" data-t="h_btn"></a>
+  </div>
+  <svg viewBox="0 0 600 560" aria-hidden="true">
+    <rect width="600" height="560" fill="#0e0e0e"/>
+    <polygon points="40,520 560,90 560,330" fill="#e4002b"/>
+    <polygon points="40,520 560,330 560,400" fill="#fff" opacity=".9"/>
+    <rect x="20" y="500" width="40" height="40" fill="#fff"/>
+    <g fill="none" stroke="#fff" stroke-width="2" id="waves"></g>
+    <rect x="460" y="40" width="100" height="14" fill="#fff"/>
+    <circle cx="510" cy="470" r="46" fill="none" stroke="#e4002b" stroke-width="10"/>
+  </svg>
+</div></header>
+<section class="sec" id="video"><div class="wrap">
+  <div class="head"><div class="n">01</div><div><h2><a href="video.html" data-t="n_video"></a></h2><p data-t="d_video"></p></div></div>
+  <div class="grid" id="g-video"></div>
+  <a class="more" href="video.html" data-more="video"></a>
+</div></section>
+<section class="sec" id="installazioni"><div class="wrap">
+  <div class="head"><div class="n">02</div><div><h2><a href="installazioni.html" data-t="t_inst"></a></h2><p data-t="d_inst"></p></div></div>
+  <div class="" id="g-inst"></div>
+  <a class="more" href="installazioni.html" data-more="installazioni"></a>
+</div></section>
+<section class="sec" id="performance"><div class="wrap">
+  <div class="head"><div class="n">03</div><div><h2><a href="performance.html" data-t="n_perf"></a></h2><p data-t="d_perf"></p></div></div>
+  <div class="grid" id="g-perf"></div>
+  <a class="more" href="performance.html" data-more="performance"></a>
+</div></section>
+<section class="sec" id="findings"><div class="wrap">
+  <div class="head"><div class="n">04</div><div><h2><a href="findings.html" data-t="t_find"></a></h2><p data-t="d_find"></p></div></div>
+  <div class="finds" id="g-find"></div>
+  <a class="more" href="findings.html" data-more="findings"></a>
+</div></section>
+<section class="sec" id="fotografia"><div class="wrap">
+  <div class="head"><div class="n">05</div><div><h2><a href="fotografia.html" data-t="n_foto"></a></h2><p data-t="d_foto"></p></div></div>
+  <div class="photos" id="g-foto"></div>
+  <a class="more" href="fotografia.html" data-more="fotografia"></a>
+</div></section>
+<section class="sec" id="bio"><div class="wrap">
+  <div class="head"><div class="n">06</div><div><h2><a href="bio.html" data-t="t_bio"></a></h2></div></div>
+  <div class="bio"><p class="lead" data-t="b_lead"></p><div><p data-t="b_1"></p></div></div>
+  <a class="more" href="bio.html" data-t="bio_more"></a>
+</div></section>
+<section class="sec contact" id="contatti"><div class="wrap">
+  <div class="head"><div class="n">07</div><div><h2 data-t="n_cont"></h2><p data-t="d_cont"></p></div></div>
+  <div class="cl" id="g-cont"></div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Ehab Halabi Abo Kher</span><a href="#" onclick="scrollTo(0,0);return false" data-t="top"></a></div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <button class="x" id="close">×</button>
+  <div class="box"><div class="frame" id="frame"></div><div class="bar"><h3 id="mt"></h3><a id="ml" href="#" target="_blank" rel="noopener"></a></div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
